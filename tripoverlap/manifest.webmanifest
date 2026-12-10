@@ -3,7 +3,7 @@
   "name": "TravelBuddies",
   "short_name": "TravelBuddies",
   "lang": "de",
-  "description": "Travel-Matching-Demo mit überlappenden Reisedaten",
+  "description": "Finde Reise-Buddys am selben Ort zur selben Zeit",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
