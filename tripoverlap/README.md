@@ -1,4 +1,4 @@
-# TripOverlap
+# TravelBuddies
 Installierbare Travel-Matching-Demo: Intro, elf Onboarding-Schritte, DE/EN, Suche nach überlappenden Reisedaten, Sprachpräferenz, simulierter Nearby-Modus, Likes und Demo-Chat.
 
 ## Starten

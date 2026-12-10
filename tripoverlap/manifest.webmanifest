@@ -1,7 +1,7 @@
 {
   "id": "/",
-  "name": "TripOverlap",
-  "short_name": "TripOverlap",
+  "name": "TravelBuddies",
+  "short_name": "TravelBuddies",
   "lang": "de",
   "description": "Travel-Matching-Demo mit überlappenden Reisedaten",
   "start_url": "/",
